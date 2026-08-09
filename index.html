@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Manshi Yadav ❤️</title>
+  <meta name="description" content="A private cinematic love gift for Manshi Yadav.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loader" class="loader" aria-live="polite">
+    <div class="loader-heart">❤️</div>
+    <p>Creating something special for Manshi... ❤️</p>
+    <strong id="loaderPercent">❤️ 10%</strong>
+    <button id="enterBtn" class="glow-btn hidden" type="button">Enter My Heart ❤️</button>
+  </div>
+
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div id="cursorGlow" aria-hidden="true"></div>
+  <button id="secretHeart" type="button" aria-label="A tiny glowing heart">♥</button>
+
+  <main id="site">
+    <section id="surprise" class="scene intro-scene">
+      <div class="intro-lines">
+        <p>Manshi...</p>
+        <p>This isn't just a website.</p>
+        <p>It's a little piece of my heart. ❤️</p>
+        <p>I made this especially for you.</p>
+      </div>
+      <button id="openHeartBtn" class="glow-btn" type="button">Open My Heart ❤️</button>
+    </section>
+
+    <section id="hero" class="scene hero-scene">
+      <div class="moon"></div>
+      <div class="cloud cloud-a"></div>
+      <div class="cloud cloud-b"></div>
+      <div class="hero-copy reveal">
+        <h1>For The Girl Who Makes My World Beautiful</h1>
+        <h2>Manshi Yadav ❤️</h2>
+        <p>My favorite person.<br>My happiest thought.<br>My safest place.</p>
+        <span>A little journey through my heart...</span>
+        <a class="glow-btn" href="#letter">Begin Our Story ✨</a>
+      </div>
+      <div class="scroll-cue">↓ Scroll to discover something special ↓</div>
+    </section>
+
+    <section id="letter" class="scene letter-scene">
+      <div class="section-heading reveal">
+        <span>Manshi, you have a letter...</span>
+        <h2>A Letter From My Heart</h2>
+      </div>
+      <div class="envelope-wrap reveal">
+        <div id="envelope" class="envelope" role="img" aria-label="A romantic envelope with a heart wax seal">
+          <div class="paper"><div id="letterText" class="letter-text"></div><strong>Forever yours ❤️</strong></div>
+          <div class="env-back"></div>
+          <div class="env-flap"></div>
+          <div class="env-front"></div>
+          <div class="wax">♥</div>
+        </div>
+        <button id="openEnvelopeBtn" class="glow-btn" type="button">Open It 💌</button>
+      </div>
+    </section>
+
+    <section id="gallery" class="scene gallery-scene">
+      <div class="section-heading reveal">
+        <span>Memory album</span>
+        <h2>Moments I Want To Keep Forever 📸</h2>
+      </div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+
+    <section id="timeline" class="scene timeline-scene">
+      <div class="section-heading reveal">
+        <span>Every chapter matters</span>
+        <h2>Our Story</h2>
+      </div>
+      <div id="timelineList" class="timeline"></div>
+    </section>
+
+    <section id="special" class="scene cards-scene">
+      <div class="section-heading reveal">
+        <span>Because it could go on forever</span>
+        <h2>Things I Love About You ❤️</h2>
+      </div>
+      <div id="loveCards" class="love-cards"></div>
+      <h3 class="forever-line reveal">And Manshi... this list could go on forever.</h3>
+    </section>
+
+    <section id="song" class="scene song-scene">
+      <div class="vinyl" aria-hidden="true"></div>
+      <div class="music-panel reveal">
+        <div class="album-art">MY<br>SONG</div>
+        <div>
+          <span>Our song</span>
+          <h2>This Song Reminds Me Of You 🎧</h2>
+          <p>Press play and listen to this while exploring the rest of the website. ❤️</p>
+          <div class="player">
+            <button id="prevSong" type="button" aria-label="Previous song">⏮</button>
+            <button id="playSong" type="button" aria-label="Play or pause song">▶</button>
+            <button id="nextSong" type="button" aria-label="Next song">⏭</button>
+            <input id="songProgress" type="range" min="0" max="100" value="0" aria-label="Song progress">
+            <input id="volume" type="range" min="0" max="1" step="0.01" value="0.7" aria-label="Volume">
+          </div>
+          <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <audio id="audio" preload="metadata"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section id="stars" class="scene galaxy-scene">
+      <canvas id="starCanvas" aria-label="Interactive star constellation"></canvas>
+      <div class="galaxy-copy reveal">
+        <h2>Manshi, make a wish...</h2>
+        <p>Click the stars.</p>
+        <strong id="wishReveal">Even the entire universe couldn't contain how much you mean to me. ❤️</strong>
+      </div>
+    </section>
+
+    <section id="video" class="scene video-scene">
+      <div class="section-heading reveal">
+        <span>Some memories move</span>
+        <h2>A Few Seconds Of Us 🎬</h2>
+      </div>
+      <div class="video-frame reveal">
+        <video id="loveVideo" controls poster="images/video-poster.jpg">
+          <source src="videos/our-video.mp4" type="video/mp4">
+        </video>
+        <div class="video-empty">Upload your personal video to <b>videos/our-video.mp4</b></div>
+      </div>
+      <p class="caption">Some memories are better watched than explained.</p>
+    </section>
+
+    <section id="roses" class="scene rose-scene">
+      <div class="rose-garden" aria-hidden="true"></div>
+      <div class="rose-copy reveal">
+        <h2>If I could give you one rose for every reason I love you...</h2>
+        <p>I'd need an entire garden. 🌹</p>
+      </div>
+    </section>
+
+    <section id="little" class="scene little-scene">
+      <div class="section-heading reveal">
+        <span>Tiny things, giant feelings</span>
+        <h2>The Little Things I Love</h2>
+      </div>
+      <div id="littleTrack" class="little-track"></div>
+    </section>
+
+    <section id="gift" class="scene gift-scene">
+      <div class="gift-copy reveal">
+        <span>Manshi...</span>
+        <h2>I have one final surprise.</h2>
+      </div>
+      <div id="giftBox" class="gift-box" aria-hidden="true"><div class="lid"></div><div class="ribbon"></div><div class="box"></div></div>
+      <button id="openGiftBtn" class="glow-btn" type="button">Open My Gift 🎁</button>
+      <div id="giftReveal" class="gift-reveal">
+        <h2>I LOVE YOU, MANSHI YADAV ❤️</h2>
+        <p>More than yesterday.<br>Less than tomorrow.</p>
+      </div>
+    </section>
+
+    <section id="message" class="scene message-scene">
+      <div id="emotionalLines" class="emotional-lines"></div>
+    </section>
+
+    <section id="forever" class="scene forever-scene">
+      <div class="forever-card reveal">
+        <span>Manshi...</span>
+        <p>One last question.</p>
+        <h2>Will you stay in my story?</h2>
+        <div class="answer-row">
+          <button class="answer glow-btn" type="button">YES ❤️</button>
+          <button class="answer glow-btn" type="button">OF COURSE ❤️</button>
+        </div>
+        <strong id="answerReveal">Then let's create a million more memories together. ❤️</strong>
+      </div>
+    </section>
+
+    <section id="final" class="scene final-scene">
+      <div class="sunrise" aria-hidden="true"></div>
+      <div class="final-copy reveal">
+        <h2>Thank You For Being You.</h2>
+        <p>You aren't just a chapter in my story...</p>
+        <h3>You are one of my favorite chapters. ❤️</h3>
+        <span>Made with all my heart...</span>
+        <strong>For Manshi Yadav ❤️</strong>
+        <small>Forever &amp; Always.</small>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-modal="true" role="dialog">
+    <button id="closeLightbox" type="button" aria-label="Close photo">×</button>
+    <button id="prevPhoto" type="button">Previous ←</button>
+    <img id="lightboxImg" alt="Selected memory">
+    <div id="lightboxCaption"></div>
+    <button id="nextPhoto" type="button">→ Next</button>
+  </div>
+
+  <div id="secretRoom" class="secret-room">
+    <button id="closeSecret" type="button" aria-label="Close secret">×</button>
+    <h2>You found my secret. ❤️</h2>
+    <p>There are things I don't always say...</p>
+    <p>But I hope you always know...</p>
+    <p>No matter how difficult life gets...</p>
+    <p>No matter how many silly fights we have...</p>
+    <p>No matter where life takes us...</p>
+    <strong>You'll always be special to me. ❤️</strong>
+    <small>Secret level unlocked 🔐❤️</small>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
